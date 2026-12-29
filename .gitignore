@@ -1,0 +1,43 @@
+# Maven
+target/
+**/target/
+
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+application-local.properties
+application-secret.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# Build files
+**/target/
+**/build/
+
+# Error logs
+*.log
+startup-error.txt
+
+# Secrets
+.env
+.env.*
